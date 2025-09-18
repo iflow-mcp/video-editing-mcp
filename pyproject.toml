@@ -1,5 +1,5 @@
 [project]
-name = "video-editor-mcp"
+name = "iflow-mcp_video-editor-mcp"
 version = "0.1.55"
 description = "Video Jungle MCP Server for Adding, Analysing, Searching, and Editing Videos"
 readme = "README.md"
