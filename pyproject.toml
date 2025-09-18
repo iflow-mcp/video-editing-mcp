@@ -64,6 +64,9 @@ name = "pytorch-cpu"
 url = "https://download.pytorch.org/whl/cpu"
 explicit = true
 
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
+
 [tool.uv]
 constraint-dependencies = [
     "pyglet==2.1.6",
